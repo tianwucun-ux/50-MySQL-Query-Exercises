@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DdlMappings">
+    <mapping uuid="41845393-cfc6-4561-9ba9-ac024cdd741e" name="DDL data source Mapping">
+      <data-sources db="9f66577d-35d5-463a-98c9-021c66cf2358" ddl="12a41198-5e0b-46b8-aa87-5fb86452142c" />
+      <scope>
+        <node kind="schema" qname="mysql_test" />
+      </scope>
+    </mapping>
+  </component>
+  <component name="SqlDataSourceStorage">
+    <option name="dataSources">
+      <list>
+        <State>
+          <option name="id" value="12a41198-5e0b-46b8-aa87-5fb86452142c" />
+          <option name="name" value="DDL data source" />
+          <option name="dbmsName" value="UNKNOWN" />
+          <option name="urls">
+            <array>
+              <option value="file://$PROJECT_DIR$/mysql_test/course.sql" />
+              <option value="file://$PROJECT_DIR$/mysql_test/score.sql" />
+              <option value="file://$PROJECT_DIR$/mysql_test/student.sql" />
+              <option value="file://$PROJECT_DIR$/mysql_test/teacher.sql" />
+            </array>
+          </option>
+          <option name="outPath" value="D:\github项目\MySQL查询练习50题" />
+          <option name="outLayout" value="File per object by schema.groovy" />
+        </State>
+      </list>
+    </option>
+  </component>
+</project>
